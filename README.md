@@ -2,6 +2,8 @@ WARNING: Do not let a mount block the brakes, wheels, controls, or the user's tr
 
 # wheelchair-mount-generator
 
+[![ci](https://github.com/andrew-myers-collab/wheelchair-mount-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/wheelchair-mount-generator/actions/workflows/ci.yml)
+
 ## Problem
 Wheelchair users often want a phone, cup, or tablet within reach, but frame tubes differ in diameter and bought mounts may not fit. This project makes a two-part tube clamp with a phone cradle, cup holder, or tablet ledge from a few measurements. `mount.scad` (OpenSCAD 2021.01) builds the parts. `mount.py` (Python standard library only) validates the settings, writes presets, renders and checks the files, and estimates the load moment.
 
@@ -29,7 +31,25 @@ CUP-22 with 400 g: moment 0.40 N*m at the tube axis. Not load tested. Check the 
 ```
 
 ## Sample renders from CI
-Pending CI. The `render` job in `.github/workflows/ci.yml` renders 12 STL files and 6 PNG files and uploads them as the `renders` artifact. OpenSCAD was not available when this project was written, so the SCAD file has not been rendered yet. The `render` command prints one line per preset, for example `CUP-22 part a: N triangles, checks OK | part b: N triangles, checks OK`.
+These images and this log come from the `render` job of the GitHub Actions workflow (real OpenSCAD output).
+
+![CUP-22_iso](docs/renders/CUP-22_iso.png)
+![CUP-25_iso](docs/renders/CUP-25_iso.png)
+![PHONE-19_iso](docs/renders/PHONE-19_iso.png)
+![PHONE-22_iso](docs/renders/PHONE-22_iso.png)
+![PHONE-32_iso](docs/renders/PHONE-32_iso.png)
+![TABLET-25_iso](docs/renders/TABLET-25_iso.png)
+
+```text
+Wheelchair mount generator. Not a medical device. Not load tested.
+Rendering with /usr/bin/openscad
+  CUP-22 part a: 1628 triangles, checks OK | part b: 780 triangles, checks OK
+  CUP-25 part a: 1640 triangles, checks OK | part b: 804 triangles, checks OK
+  PHONE-22 part a: 784 triangles, checks OK | part b: 780 triangles, checks OK
+  PHONE-19 part a: 768 triangles, checks OK | part b: 772 triangles, checks OK
+  TABLET-25 part a: 776 triangles, checks OK | part b: 804 triangles, checks OK
+  PHONE-32 part a: 816 triangles, checks OK | part b: 820 triangles, checks OK
+```
 
 ## Parameters
 All lengths in mm, angles in degrees. Tube axis along Z, accessory side is +X.
