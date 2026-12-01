@@ -1,0 +1,92 @@
+{
+  "parameterSets": {
+    "CUP-22": {
+      "tube_diameter": "22.2",
+      "liner_allowance": "1",
+      "clamp_width": "25",
+      "clamp_wall": "5",
+      "clamp_gap": "3",
+      "arm_length": "40",
+      "bolt_size": "M5",
+      "accessory": "cup",
+      "cup_top_diameter": "85",
+      "cup_bottom_diameter": "65",
+      "cup_depth": "80",
+      "holder_wall": "2.4"
+    },
+    "CUP-25": {
+      "tube_diameter": "25.4",
+      "liner_allowance": "1",
+      "clamp_width": "25",
+      "clamp_wall": "5",
+      "clamp_gap": "3",
+      "arm_length": "40",
+      "bolt_size": "M5",
+      "accessory": "cup",
+      "cup_top_diameter": "85",
+      "cup_bottom_diameter": "65",
+      "cup_depth": "80",
+      "holder_wall": "2.4"
+    },
+    "PHONE-22": {
+      "tube_diameter": "22.2",
+      "liner_allowance": "1",
+      "clamp_width": "25",
+      "clamp_wall": "5",
+      "clamp_gap": "3",
+      "arm_length": "40",
+      "bolt_size": "M5",
+      "accessory": "phone",
+      "tilt_angle": "20",
+      "device_width": "78",
+      "device_thickness": "11",
+      "cradle_lip": "6",
+      "cradle_height": "90"
+    },
+    "PHONE-19": {
+      "tube_diameter": "19",
+      "liner_allowance": "1",
+      "clamp_width": "25",
+      "clamp_wall": "5",
+      "clamp_gap": "3",
+      "arm_length": "0",
+      "bolt_size": "M5",
+      "accessory": "phone",
+      "tilt_angle": "20",
+      "device_width": "78",
+      "device_thickness": "11",
+      "cradle_lip": "6",
+      "cradle_height": "90"
+    },
+    "TABLET-25": {
+      "tube_diameter": "25.4",
+      "liner_allowance": "1",
+      "clamp_width": "25",
+      "clamp_wall": "5",
+      "clamp_gap": "3",
+      "arm_length": "30",
+      "bolt_size": "M5",
+      "accessory": "tablet",
+      "tilt_angle": "20",
+      "device_width": "180",
+      "device_thickness": "9",
+      "cradle_lip": "8"
+    },
+    "PHONE-32": {
+      "tube_diameter": "31.8",
+      "liner_allowance": "1",
+      "clamp_width": "25",
+      "clamp_wall": "5",
+      "clamp_gap": "3",
+      "arm_length": "40",
+      "bolt_size": "M5",
+      "accessory": "phone",
+      "tilt_angle": "45",
+      "device_width": "78",
+      "device_thickness": "11",
+      "cradle_lip": "6",
+      "cradle_height": "90"
+    }
+  },
+  "fileFormatVersion": "1"
+}
