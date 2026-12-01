@@ -320,7 +320,7 @@ def scad_defines(p, part):
 def scad_command(exe, p, part, out, png=False):
     cmd = [exe, "-o", str(out)]
     if png:
-        cmd += ["--imgsize=800,600", "--camera=0,0,0,60,0,30,500", "--autocenter", "--viewall", "--projection=p"]
+        cmd += ["--imgsize=800,600", "--autocenter", "--viewall"]
     return cmd + scad_defines(p, part) + [str(ROOT / "mount.scad")]
 
 
